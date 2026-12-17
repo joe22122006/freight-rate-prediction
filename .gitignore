@@ -1,0 +1,5 @@
+data/
+score.py
+*.pdf
+!report/Freight_Rate_Report.pdf
+__pycache__/

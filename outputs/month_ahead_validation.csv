@@ -1,0 +1,13 @@
+month,model,MAE,MAPE_%,RMSE,median_APE_%,MAE_all_rows
+2025-07,lane_median_baseline,116.4,4.86,280.03,3.73,160.69
+2025-07,lgbm_with_market_and_quote,50.72,2.2,221.9,1.14,95.55
+2025-07,lgbm_final,74.08,3.03,229.41,2.46,118.61
+2025-08,lane_median_baseline,103.07,4.34,267.64,3.16,144.5
+2025-08,lgbm_with_market_and_quote,110.47,5.82,240.7,4.27,151.67
+2025-08,lgbm_final,53.81,2.3,205.95,1.68,95.88
+2025-09,lane_median_baseline,100.45,4.27,254.98,3.1,141.51
+2025-09,lgbm_with_market_and_quote,90.56,3.41,241.69,2.83,131.41
+2025-09,lgbm_final,56.1,2.39,219.95,1.56,97.35
+2025-10,lane_median_baseline,95.09,4.0,302.51,2.98,143.62
+2025-10,lgbm_with_market_and_quote,76.74,3.15,290.14,2.32,125.44
+2025-10,lgbm_final,50.78,2.09,279.32,1.43,99.88
